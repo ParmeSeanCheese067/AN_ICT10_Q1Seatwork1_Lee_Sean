@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working With Data Types</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.2.2/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.2.2/core.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #0d2a4a;
+            --mid-blue: #134074;
+            --muted-blue: #4b80a4;
+            --border: #c8d8e4;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #b8d8d8;
+            background-image: url('sky.png');
+            background-size: cover;
+            background-position: center bottom;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        #output h1 {
+        font-size: 28px;
+        font-weight: 900;
+        color: var(--navy);
+        letter-spacing: 1px;
+        margin-bottom: 16px;
+        text-align: center;
+}
+
+        #output {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            width: 100%;
+            max-width: 520px;
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 22px;
+            box-shadow: 0 24px 60px rgba(13, 42, 74, 0.18);
+        }
+
+        .data-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .data-item label {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--muted-blue);
+            letter-spacing: 1.2px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .data-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            padding: 11px 16px;
+            border: 1.5px solid var(--border);
+            border-radius: 8px;
+            font-size: 13px;
+            color: var(--navy);
+            background: #fafcfe;
+            word-break: break-word;
+        }
+
+        .data-type {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--muted-blue);
+            background: #eaf2f8;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-left: 8px;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="output"></div>
+    
+    <py-script src="main.py"></py-script>
+    
+</body>
+</html>
